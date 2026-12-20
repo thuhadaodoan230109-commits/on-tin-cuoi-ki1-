@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Ôn tập Tin học 12 - Cuối kì I</title>
+<meta name="claude:search" content="Web luyện trắc nghiệm Tin học lớp 12 cuối kì I. Câu hỏi về AI, mạng máy tính, HTML, CSS, biểu mẫu được chia thành các đề 25 câu không trùng nhau, có giải thích đáp án và làm lại nhiều lần. Giao diện giống Azota.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1d2433;--mu:#667085;--pr:#2f6fed;--ok:#16a34a;--okb:#e8f7ee;--no:#dc2626;--nob:#fdecec;--bd:#dde2ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171f;--card:#1e2330;--tx:#e8ebf3;--mu:#9aa3b5;--pr:#6b9bff;--ok:#4ade80;--okb:#173324;--no:#f87171;--nob:#3a1b1b;--bd:#2f3646}}
+:root[data-theme="dark"]{--bg:#14171f;--card:#1e2330;--tx:#e8ebf3;--mu:#9aa3b5;--pr:#6b9bff;--ok:#4ade80;--okb:#173324;--no:#f87171;--nob:#3a1b1b;--bd:#2f3646}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{max-width:720px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:1.4rem;margin:0 0 4px}h2{font-size:1.1rem;margin:0 0 10px}.mu{color:var(--mu);font-size:.92rem}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:10px 14px}
+button.p{background:var(--pr);border-color:var(--pr);color:#fff;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>button{flex:1;min-width:130px}
+.opt{display:block;width:100%;text-align:left;margin-top:8px;padding:12px 14px;white-space:pre-wrap}
+.opt.ok{background:var(--okb);border-color:var(--ok)}.opt.no{background:var(--nob);border-color:var(--no)}
+.bar{height:8px;background:var(--bd);border-radius:6px;overflow:hidden;margin:8px 0 14px}.bar>i{display:block;height:100%;background:var(--pr)}
+.exp{margin-top:12px;padding:10px 12px;border-left:4px solid var(--pr);background:var(--bg);border-radius:6px;font-size:.95rem}
+.big{font-size:2.4rem;font-weight:700;color:var(--pr)}
+.w{border-top:1px solid var(--bd);padding:10px 0;font-size:.95rem}.w b{color:var(--ok)}
+.stem{white-space:pre-wrap;font-weight:600}button.ok{background:var(--okb);border-color:var(--ok)}button.no{background:var(--nob);border-color:var(--no)}</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const Q=`Chatbot AI tạo hình hoạt hình từ mô tả văn bản thuộc lĩnh vực nào?|Xử lý ngôn ngữ tự nhiên|AI tạo sinh|Thị giác máy tính|Học máy|1|Tạo ra nội dung mới (hình ảnh) từ mô tả là AI tạo sinh.
+Khả năng hiểu ngôn ngữ của hệ thống AI được giải thích đúng nhất là:|Giao tiếp với nhau bằng ngôn ngữ tự nhiên|Giao tiếp được với con người bằng ngôn ngữ tự nhiên|Phiên dịch như con người|Hiểu rất nhiều ngôn ngữ khác nhau|1|
+Mô tả đúng nhất về tri thức của ChatGPT:|Chỉ biết các chủ đề được lập trình sẵn|Sau huấn luyện tự học từ người dùng để hoàn thiện tri thức|Thu thập thông tin internet theo thời gian thực để cập nhật|Có tri thức từ lượng lớn văn bản (sách, bài báo, web) trong quá trình huấn luyện|3|
+Nghiên cứu chính của lĩnh vực Học máy là:|Tạo nội dung văn bản, âm thanh, video|Học từ dữ liệu thu được trong quá trình hoạt động|Giao tiếp với con người bằng ngôn ngữ tự nhiên|Thu nhận và xử lý hình ảnh|1|
+Câu nào là cảnh báo về ảnh hưởng tiêu cực của AI?|Nhiều thông tin giả mạo được phát tán|Một số công việc sẽ không còn tồn tại|Máy móc sẽ thay thế con người ở nhiều công việc|Xuất hiện nhiều rô-bốt thông minh|0|Đề gốc không rõ ràng, đáp án theo hướng thông tin giả mạo (deepfake). Hãy hỏi giáo viên nếu cần.
+Nhận dạng vân tay, khuôn mặt trên điện thoại là ứng dụng AI trong lĩnh vực:|Thiết kế đồ họa|Điều khiển tự động|Tiện ích thông minh|Dịch vụ khách hàng|2|
+Trong giáo dục, AI được dùng để:|Quản lý hồ sơ học sinh|Cá nhân hóa học tập qua hệ thống E-learning|Tạo đồ chơi giáo dục|Tối ưu hoạt động ngoại khóa|1|
+Lĩnh vực nào KHÔNG thuộc phạm vi nghiên cứu của AI?|Xử lý ngôn ngữ tự nhiên|Thị giác máy tính|Học máy|Khoa học thần kinh|3|
+Khả năng nào là nội dung nghiên cứu chính của AI tạo sinh?|Tự học từ dữ liệu khi hoạt động|Giao tiếp bằng ngôn ngữ tự nhiên|Nhận dạng thông tin từ hình ảnh|Tạo ra văn bản, hình ảnh, âm thanh|3|
+Máy A gửi 10 gói tin, máy B chỉ nhận 8. Giao thức nào kiểm tra và khắc phục lỗi?|TCP|FTP|IP|DNS|0|TCP đảm bảo tin cậy: gói mất sẽ được gửi lại.
+Tập hợp quy tắc về cách các thiết bị trong mạng giao tiếp gọi là:|Giao thức mạng|Quy định mạng|Quy định truyền thông|Giao thức giao tiếp mạng|0|
+Thiết bị nào định tuyến dữ liệu giữa các mạng khác nhau?|Switch|Hub|Access Point|Router|3|
+Thiết bị nào kết nối các mạng khác nhau lại với nhau?|Switch|Hub|Modem|Router|3|
+Thiết bị nào trong mạng LAN chuyển tiếp dữ liệu giữa các thiết bị?|Router|Modem|Switch|Access Point|2|
+Giao thức TCP đảm bảo điều gì?|Độ tin cậy và đúng thứ tự|Chia dữ liệu thành các tệp|Chuyển IP thành tên miền|Truyền không cần kết nối|0|Chuyển IP thành tên miền là việc của DNS.
+Hành vi nào KHÔNG thể hiện tính nhân văn trên không gian mạng?|Tôn trọng quan điểm người khác|Hỗ trợ người khác khi cần|Chia sẻ kiến thức có giá trị|Chia sẻ địa chỉ của bạn bè để dễ tìm kiếm|3|Chia sẻ thông tin cá nhân của người khác là xâm phạm quyền riêng tư.
+Lựa chọn nào thể hiện tính nhân văn trong không gian mạng?|Chia sẻ thông tin cá nhân|Tránh tiếp xúc người lạ|Đăng bài chê trách bạn làm việc xấu|Tôn trọng và hỗ trợ người khác|3|
+Ưu điểm nào KHÔNG phải của giao tiếp qua không gian mạng?|Linh hoạt thời gian, địa điểm|Dễ lưu trữ thông tin trao đổi|Hiểu rõ hơn ngôn ngữ cơ thể người khác|Nhiều người cùng tham gia|2|Giao tiếp qua mạng khó quan sát cử chỉ, biểu cảm.
+Lựa chọn nào thể hiện tính nhân văn khi giao tiếp qua mạng?|Phản ánh hành vi xấu một cách có trách nhiệm|Mạo danh công an để lừa đảo|Phát tán video bạo lực học đường|Chia sẻ thông tin giật gân|0|
+Phần thân của văn bản HTML được xác định bởi phần tử:|<body>|<head>|<html>|<title>|0|
+Thẻ HTML nào định nghĩa một đoạn văn bản?|<hr>|<p>|<br>|<pre>|1|
+Phần tử nào in nghiêng văn bản?|<mark>|<em>|<u>|<strong>|1|<strong> in đậm, <u> gạch chân.
+Phần tử <a> dùng để:|Tạo đoạn văn bản|Tạo tiêu đề|Tạo siêu liên kết|Tạo bảng|2|
+Thẻ nào chèn hình ảnh vào HTML?|<pic>|<img>|<picture>|<image>|1|
+Thẻ nào tạo các hàng trong bảng?|<td>|<th>|<tr>|<caption>|2|<td> là ô dữ liệu, <th> là ô tiêu đề.
+Điều khiển nào cho phép chọn nhiều mục cùng lúc?|Radio button|Text box|Checkbox|Submit button|2|
+Đoạn <!DOCTYPE html><html><head><title>Website</title></head><body><h1>Welcome</h1></body></html> có ý nghĩa gì?|Tạo cấu trúc cơ bản trang web, tiêu đề "Website", nội dung "Welcome"|Hiển thị "Welcome" và đoạn văn nhưng không có head|Chỉ khai báo HTML5, không có nội dung|Trang web không hợp lệ vì thiếu thẻ html kết thúc|0|
+<a href="https://google.com" target="_blank">Search</a> mở liên kết như thế nào?|Trong cùng tab hiện tại|Trong một tab mới|Trong một cửa sổ mới|Không mở được do thiếu rel|1|
+<video src="video.mp4" controls height="300" width="400"></video> sẽ:|Hiển thị video rộng 400px, cao 300px, có thanh điều khiển|Không chạy vì thiếu autoplay|Tự chạy khi tải trang|Hiển thị video cao 400px, rộng 400px, có thanh điều khiển|0|controls hiện thanh điều khiển, width/height theo pixel.
+Thẻ <table> kết hợp thẻ nào để tạo hàng tiêu đề và hàng nội dung?|<tr>, <th>, <td>|<row>, <col>, <data>|<header>, <body>, <footer>|<frame>, <table-row>, <table-data>|0|
+Liên kết "Xem thêm" đến tệp noidung.pdf cùng thư mục:|<a href="/files/noidung.pdf" target="_self">Xem thêm</a>|<a link="noidung.pdf" display="Xem thêm"></a>|<a href="noidung.pdf">Xem thêm</a>|<a src="files/noidung.pdf">Xem thêm</a>|2|Liên kết dùng thuộc tính href, cùng thư mục chỉ cần tên tệp.
+Danh sách gạch đầu dòng hình vuông cho Sách, Vở, Bút:|<ol type="square"> ...|<ul type="square"> <li>...|<list type="square"> <item>...|<ul list-style="square"> <li>...|1|<ul> là danh sách không thứ tự, type="square" cho dấu vuông.
+Muốn ảnh rộng 300px, giữ nguyên tỉ lệ:|Chỉ đổi width thành 300, xóa height|Đổi width thành 300, height thành auto|Chỉ đổi height thành 300, xóa width|Đổi cả width và height thành 300|0|Khai báo một chiều thì chiều kia tự tính theo tỉ lệ.
+Khai báo tạo ô nhập xâu kí tự trong form:|<textfield>|<input type="text">|<textinput type="text">|<input type="textfield">|1|
+Khai báo siêu liên kết đúng cú pháp:|<a> https://vnedu.vn</a>|<a href="https://vnedu.vn"> Trang điểm </a>|<a href="https://vnedu.vn" Trang điểm </a>|<a href="https://vnedu.vn" Trang điểm /a>|1|
+Thẻ tạo danh sách có thứ tự:|<ul>|<ol>|<dl>|<li>|1|
+Để tạo liên kết đến hình ảnh, URL được đặt vào thuộc tính nào của thẻ <a>?|src|img|href|alt|2|
+CSS để h1, h2, h3 có chữ màu đỏ:|<h1>, <h2>, <h3> {color: "red";}|h1, h2, h3 {color: "red";}|h1, h2, h3 {color = "red";}|h1, h2, h3 <color: "red";>|1|Bộ chọn viết tên thẻ không có dấu < >, khai báo dạng thuộc tính: giá trị.
+CSS để p có phông Serif, cỡ chữ 12 pixel:|<p> {font-family: "Serif"; font-size: 12px;}|p {font-family: "Serif"; font-size: 12px;}|p {font-family: "Serif"; font-size: 12pixel;}|<p> {font-family: "Serif"; font-size: 12pixel;}|1|Đơn vị pixel viết là px.
+CSS để textarea có phông Serif, nền vàng:|<textarea> {font-family: "Serif"; color: yellow;}|textarea {font-family: "Serif"; background-color: yellow;}|textarea {font-family: "Serif"; bkcolor: yellow;}|<textarea> {font-family: "Serif"; background-color: yellow;}|1|Màu nền dùng background-color, color là màu chữ.
+Khi xây trang web có hình ảnh, video, văn bản, cách làm phù hợp là:|Chỉ dùng thẻ <p> cho mọi nội dung|Đặt toàn bộ nội dung trong thẻ <head>|Kết hợp <p>, <img>, <video>, <table> phù hợp nội dung|Chỉ dùng thẻ <img> cho mọi nội dung|2|
+Thiết bị nào thuộc nhóm thiết bị đầu cuối của người dùng?|Switch|Access Point|Router|Máy tính cá nhân|3|
+Nam du học ở Anh vẫn video call với gia đình ở Việt Nam. Đây là ưu điểm nào?|Tăng bảo mật thông tin cá nhân|Không phụ thuộc không gian và thời gian|Lưu trữ thông tin mãi mãi|Ẩn danh để dễ bày tỏ quan điểm|1|
+Ví dụ nào là ứng dụng của trí tuệ nhân tạo?|Trình chiếu bài giảng điện tử|In tài liệu ra giấy|Lưu tệp vào ổ cứng|Nhận dạng khuôn mặt|3|
+AI đề xuất nội dung trên mạng xã hội có thể dẫn đến rủi ro:|Nội dung cá nhân hóa theo sở thích|Tiếp cận thông tin nhanh hơn|Tăng khả năng giải trí|Người dùng dễ lệ thuộc và tiếp nhận thông tin một chiều|3|
+Khai báo đúng để tạo ô nhập văn bản nhiều dòng:|<input type="textarea" name="ghiChu">|<textarea name="ghiChu" width="200" height="100">|<textbox name="ghiChu" lines="5">|<textarea name="ghiChu" rows="5" cols="30"></textarea>|3|Dùng rows và cols, có thẻ đóng.
+Liên kết từ trang chủ đến trang lienhe.html:|<a src="lienhe.html">Liên hệ</a>|<a href="lienhe.html">Liên hệ</a>|<link src="lienhe.html">Liên hệ</link>|<href="lienhe.html">Liên hệ</href>|1|
+Thuộc tính nào hiển thị nút điều khiển video (play, pause, âm lượng)?|action|manipulate|playback|controls|3|
+Khác biệt cơ bản giữa GET và POST trong biểu mẫu:|GET gửi dữ liệu hiển thị trên thanh địa chỉ|POST chỉ dùng cho văn bản|GET gửi dữ liệu nhanh hơn POST|POST không cần máy chủ xử lí|0|POST không hiển thị dữ liệu trên địa chỉ nên phù hợp thông tin nhạy cảm.
+AI ứng dụng vào lĩnh vực nào để chẩn đoán bệnh nhanh hơn?|Nông nghiệp|Giáo dục|Y tế|Du lịch|2|
+Ô nhập họ tên có sẵn nội dung mặc định Nguyen Van A:|<input type="text" name="hoten">|<input type="text">Nguyen Van A</input>|<textarea name="hoten" value="Nguyen Van A"></textarea>|<input type="text" name="hoten" value="Nguyen Van A">|3|Nội dung mặc định đặt ở thuộc tính value.
+Thuộc tính src của <iframe> dùng để:|Xác định tài nguyên web được hiển thị|Xác định tiêu đề của iframe|Xác định tên trang web nhúng|Xác định kiểu tệp nhúng|0|
+Văn bản đặt trong thẻ <p> có ý nghĩa gì?|Được trình bày thành một đoạn riêng biệt|Tự động in đậm|Trở thành liên kết|Trở thành tiêu đề|0|
+Lớp học nối có dây nhiều máy để bàn dùng chung máy in. Thiết bị phù hợp nhất:|Modem|Trình duyệt web|Switch|Access Point|2|
+Cách sử dụng AI phù hợp là:|Tin mọi kết quả AI đưa ra|Kiểm tra lại thông tin|Dùng AI thay cho suy nghĩ|Chia sẻ ngay sản phẩm AI|1|
+Khai báo nào SAI cú pháp?|<a> href="https://hoc10.vn"> Trang Hoc10.vn</a>|<h1> Chương I </h1>|<em> Mục 1.1 </em>|<a href="https://hoc10.vn"> Trang Hoc10.vn </a>|0|
+Nhược điểm của giao tiếp trong không gian mạng:|Không thể diễn ra mọi lúc mọi nơi|Phương tiện giao tiếp không đa dạng|Có độ trễ do đường truyền và nền tảng công nghệ|Khó mở rộng kết nối người cùng sở thích|2|
+Vì sao cần khai báo thuộc tính src của thẻ <img>?|Chỉ ra đường dẫn đến tệp hình ảnh cần hiển thị|Xác định kích thước hình ảnh|Tạo liên kết cho hình ảnh|Đặt tên cho hình ảnh|0|
+Cấu trúc cơ bản của trang web HTML gồm:|head và footer|body và footer|html, head và body|title và meta|2|
+Thẻ HTML nào dùng để tạo liên kết đến trang web khác?|<p>|<link>|<img>|<a>|3|
+Biểu mẫu chỉ cho chọn một trong các mức học lực Giỏi, Khá, Trung bình. Cách khai báo phù hợp nhất là:|Dùng 3 ô radio có cùng thuộc tính name|Dùng 3 ô checkbox|Dùng 1 ô textarea|Dùng 3 ô text|0|Radio cùng name thuộc cùng một nhóm nên chỉ chọn được một.
+Khai báo nào chèn ảnh hinhanh.jpg vào trang web?|<image href="hinhanh.jpg" alt="Ảnh minh họa">|<img src="hinhanh.jpg" alt="Ảnh minh họa">|<img href="hinhanh.jpg" alt="Ảnh minh họa">|<image src="hinhanh.jpg" alt="Ảnh minh họa">|1|Thẻ <img> dùng thuộc tính src để chỉ đường dẫn ảnh.
+Thẻ nào được dùng để khai báo hàng trong bảng?|<th>|<td>|<tr>|<table>|2|
+Thẻ nào dùng để tạo danh sách không có thứ tự?|<ul>|<dl>|<ol>|<li>|0|<ol> là danh sách có thứ tự.
+HTML là viết tắt của cụm từ nào?|Hyperlinks and Text Markup Language|HyperText Makeup Language|HyperText Markup Language|Home Tool Markup Language|2|
+Mã HTML nào tạo hộp nhập mật khẩu ẩn kí tự khi nhập?|<input type="password">|<input type="password" display="none">|<input type="password" visibility="hidden">|<input type="text">|0|type="password" tự ẩn kí tự.
+Thẻ HTML nào nhấn mạnh văn bản quan trọng bằng cách bôi đậm?|<important>|<bold>|<em>|<strong>|3|<em> in nghiêng.
+Để chèn một tệp hình ảnh vào trang web HTML, sử dụng thẻ nào?|<video>|<picture>|<media>|<img>|3|`.trim().split('\n').map(l=>{const p=l.split('|');return{q:p[0],o:p.slice(1,5),a:+p[5],e:p[6]||''}});
+const R=25,app=document.getElementById('app');
+let deck,ri,S;
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const save=()=>{try{localStorage.setItem('k12tin',JSON.stringify({deck}))}catch(e){}};
+(()=>{try{const s=JSON.parse(localStorage.getItem('k12tin'));if(s&&s.deck&&s.deck.length===Q.length){deck=s.deck;return}}catch(e){}deck=shuf(Q.map((_,i)=>i))})();
+const nR=()=>Math.ceil(deck.length/R);
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function btn(x,f,c){const b=el('button',c,x);b.onclick=f;return b}
+function prep(q){const ix=shuf([0,1,2,3]);return{q:q.q,o:ix.map(i=>q.o[i]),a:ix.indexOf(q.a),e:q.e}}
+function home(){
+ app.textContent='';
+ const c=el('div','card');c.append(el('h1',0,'Ôn tập Tin học 12 - Cuối kì I'),el('div','mu',Q.length+' câu chia thành '+nR()+' đề, mỗi đề tối đa '+R+' câu. Các đề không trùng câu nên làm hết là ôn đủ toàn bộ.'));
+ app.append(c);
+ const d=el('div','card');d.append(el('h2',0,'Chọn đề'));
+ const r=el('div','row');
+ for(let i=0;i<nR();i++){const n=Math.min(R,deck.length-i*R);r.append(btn('Đề '+(i+1)+' ('+n+' câu)',()=>start(i),'p'))}
+ d.append(r);
+ d.append(el('div','mu','Mỗi lần làm, thứ tự đáp án được xáo trộn nên có thể làm lại nhiều lần.'));
+ const t=el('div','row');t.style.marginTop='12px';
+ t.append(btn('Xáo trộn lại cách chia đề',()=>{deck=shuf(Q.map((_,i)=>i));save();home()}));
+ d.append(t);app.append(d);const g=el('div','card');g.append(el('h2',0,'Phần đúng sai'),el('div','mu',TF.length+' câu, mỗi câu 4 ý chọn Đúng hoặc Sai, có giải thích. Thứ tự câu được xáo trộn mỗi lần làm.'),btn('Làm phần đúng sai',tfStart,'p'));app.append(g)}
+function start(i,only){
+ const items=only||deck.slice(i*R,i*R+R).map(k=>Q[k]);
+ S={i,items:shuf(items).map(prep),n:0,sc:0,bad:[],done:false,only:!!only};ask()}
+function ask(){
+ app.textContent='';
+ const q=S.items[S.n],c=el('div','card');
+ c.append(el('div','mu',(S.only?'Ôn câu sai':'Đề '+(S.i+1))+' - Câu '+(S.n+1)+'/'+S.items.length));
+ const b=el('div','bar'),f=el('i');f.style.width=(S.n/S.items.length*100)+'%';b.append(f);c.append(b);
+ c.append(el('h2',0,q.q));
+ const nx=btn(S.n+1<S.items.length?'Câu tiếp theo':'Xem kết quả',()=>{S.n++;S.n<S.items.length?ask():result()},'p');
+ nx.style.marginTop='12px';
+ const ob=q.o.map((t,k)=>{const o=btn(t,()=>{
+   ob.forEach((x,j)=>{x.disabled=true;if(j===q.a)x.classList.add('ok')});
+   if(k===q.a)S.sc++;else{o.classList.add('no');S.bad.push(q)}
+   const e=el('div','exp',(k===q.a?'Chính xác. ':'Chưa đúng. ')+'Đáp án: '+q.o[q.a]+(q.e?'. '+q.e:''));
+   c.append(e,nx)},'opt');c.append(o);return o});
+ app.append(c);
+ app.append(btn('Thoát về trang chủ',home))}
+function result(){
+ app.textContent='';
+ const T=S.items.length,c=el('div','card');
+ c.append(el('div','mu','Kết quả'),el('div','big',S.sc+'/'+T),el('div','mu','Tương đương '+(S.sc/T*10).toFixed(1)+' điểm trên thang 10'));
+ app.append(c);
+ const r=el('div','row');r.style.marginBottom='14px';
+ r.append(btn('Làm lại',()=>S.only?start(S.i,S.bad.length?S.bad.map(x=>x):null):start(S.i),'p'));
+ if(S.bad.length&&!S.only){const bad=S.bad.map(b=>Q.find(q=>q.q===b.q));r.append(btn('Ôn lại câu sai',()=>start(S.i,bad)))}
+ if(!S.only&&S.i+1<nR())r.append(btn('Đề tiếp theo',()=>start(S.i+1)));
+ r.append(btn('Trang chủ',home));app.append(r);
+ if(S.bad.length){const w=el('div','card');w.append(el('h2',0,'Các câu làm sai ('+S.bad.length+')'));
+  S.bad.forEach(q=>{const d=el('div','w');d.append(el('div',0,q.q));const a=el('div','mu');a.append('Đáp án đúng: ');const bb=el('b',0,q.o[q.a]);a.append(bb);d.append(a);if(q.e)d.append(el('div','mu',q.e));w.append(d)});app.append(w)}
+ else app.append(el('div','card','Tuyệt vời, bạn làm đúng hết!'))}
+const TF=[
+{q:`Nhà Hà có mạng: nhà mạng nối Modem; từ Modem có hai cáp xoắn đôi nối tới Switch và Access Point; 2 máy tính bàn nối Switch bằng cáp; 4 laptop nối Access Point bằng wifi.`,i:[
+['Hệ thống mạng nhà Hà là một mạng LAN.',1,'Các thiết bị nằm trong phạm vi một nhà.'],
+['Có 6 thiết bị đầu cuối trong hệ thống.',1,'2 máy bàn cộng 4 laptop.'],
+['Thay Switch bằng Router thì mạng vẫn hoạt động bình thường.',0,'Router định tuyến giữa các mạng, không thay đơn thuần Switch chuyển tiếp nội bộ.'],
+['Khi Modem hỏng, nối nhà mạng vào Switch, Switch vào Access Point thì mạng vẫn bình thường.',0,'Modem là thiết bị nối ra đường truyền của nhà mạng nên không thể bỏ qua.']]},
+{q:`Nhà Hà có mạng: nhà mạng nối Modem; Modem nối tới Switch và Access Point; 1 máy tính bàn nối Switch bằng cáp; 2 laptop nối Access Point bằng wifi.`,i:[
+['Hệ thống mạng nhà Hà là một mạng LAN.',1,''],
+['Có 6 thiết bị đầu cuối trong hệ thống.',0,'Chỉ có 3: 1 máy bàn và 2 laptop.'],
+['Thay Switch bằng Router thì mạng vẫn hoạt động bình thường.',0,'Router và Switch có chức năng khác nhau.'],
+['Khi Switch hỏng, các laptop vẫn kết nối mạng bình thường.',1,'Laptop kết nối qua Access Point, không qua Switch.']]},
+{q:`Cho mã HTML:
+<img src="hoasen.jpg" alt="" width="1024" height="768">
+<h3>KỶ NIỆM 134 NĂM NGÀY SINH CHỦ TỊCH HỒ CHÍ MINH</h3>
+<a href="https://bit.ly/Taphuan_Paris"></a>
+<p>Các bài hát về Bác Hồ:</p>
+<audio src="tam_ao_Bac_Ho.mp3" controls></audio>
+<video src="Mien_Nam_nho_Bac.MP4" controls></video>`,i:[
+['Đoạn mã có dùng thẻ chèn âm thanh vào trang web.',1,'Thẻ <audio>.'],
+['Trang web có một video về Bác được mở khi bấm nút Play.',1,'Thẻ <video> có thuộc tính controls.'],
+['Chương trình định dạng hình ảnh có chiều cao 768cm.',0,'Đơn vị của height là pixel, không phải cm.'],
+['Xóa các thẻ <a href></a> để xóa ảnh trong web.',0,'Ảnh được chèn bằng thẻ <img>, không phải thẻ <a>.']]},
+{q:`Huy thiết kế trang web có mã:
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Quảng Trị quê tôi</title></head>
+<body>
+<h1>Hình ảnh Quảng Trị</h1>
+<img src="QuangTri.jpg" alt="Ảnh đẹp" width="200">
+<p>Đây là hình ảnh mô tả về khung cảnh Quảng Trị nên thơ</p>
+</body>
+</html>`,i:[
+['Đoạn mã tuân thủ đúng cấu trúc cơ bản của một trang web HTML.',1,'Có html, head, body.'],
+['Tiêu đề của trang web là: Hình ảnh Quảng Trị.',0,'Tiêu đề trang là nội dung thẻ <title>: Quảng Trị quê tôi.'],
+['Thêm <p>Bãi biển cửa Tùng</p> vào phần <head> để làm chú thích dưới ảnh.',0,'Nội dung hiển thị phải đặt trong <body>.'],
+['Bỏ dòng <title> thì trang web vẫn hiển thị bình thường.',1,'Thiếu title chỉ làm tab không có tên, nội dung vẫn hiện.']]},
+{q:`Uyên viết mã bảng:
+<table>
+<tr><th>STT</th><th>Họ và tên</th><th>Chức vụ</th></tr>
+<tr><td>1</td><td>Nguyễn Thảo Linh</td><td>Lớp trưởng</td></tr>
+</table>`,i:[
+['Đoạn mã tạo bảng có 3 hàng.',0,'Có 2 hàng (2 thẻ <tr>), 3 cột.'],
+['Thẻ <td> giúp tạo tiêu đề in đậm cho bảng.',0,'Ô tiêu đề dùng <th>.'],
+['Để thêm 1 hàng vào bảng ta dùng thẻ <tr>.',1,''],
+['Để thêm đường viền cho bảng ta thêm thuộc tính border="1".',1,'']]},
+{q:`Trường THPT Y tạo thư mục TÀI LIỆU GIẢNG DẠY trên máy chủ nội bộ. Nhóm GIÁO VIÊN được sao chép và chỉnh sửa tệp nhưng không được toàn quyền quản lý thư mục.`,i:[
+['Phân quyền Change cho nhóm GIÁO VIÊN cho phép sao chép và chỉnh sửa tệp.',1,''],
+['Phân quyền Read cho nhóm GIÁO VIÊN vẫn cho phép chỉnh sửa nội dung tệp.',0,'Read chỉ cho đọc.'],
+['Phân quyền Full Control cho GIÁO VIÊN là không phù hợp vì vượt yêu cầu.',1,'Full Control là toàn quyền quản lý.'],
+['Phân quyền Change cho nhóm Everyone giúp đảm bảo an toàn, bảo mật dữ liệu.',0,'Cho mọi người quyền sửa làm giảm an toàn dữ liệu.']]},
+{q:`Bình thiết kế trang web giới thiệu ẩm thực và chèn hình bằng thẻ <img> với các thuộc tính đường dẫn, văn bản thay thế, height, width.`,i:[
+['Thẻ <img> có cả thẻ mở và thẻ đóng.',0,'<img> là thẻ rỗng, chỉ có thẻ mở.'],
+['Thuộc tính height dùng để thiết đặt chiều cao của ảnh.',1,''],
+['Thuộc tính alt có thể thay thế thuộc tính src nếu ảnh không hiển thị.',0,'alt chỉ là văn bản thay thế, không thay được src.'],
+['Không khai báo width và height sẽ khiến ảnh không hiển thị.',0,'Ảnh vẫn hiện theo kích thước gốc.']]},
+{q:`Biểu mẫu đăng kí câu lạc bộ có: ô nhập họ tên; giới tính Nam/Nữ (nút tròn); chọn câu lạc bộ CLB Bóng đá, CLB Vovinam (ô vuông); khung nhập lí do tham gia.`,i:[
+['Ô Nhập họ tên khai báo bằng <input type="text"> để nhập trên một dòng.',1,''],
+['Giới tính khai báo bằng <input type="radio"> nên chọn được đồng thời cả hai.',0,'Radio cùng nhóm chỉ chọn được một.'],
+['Các CLB khai báo bằng <input type="checkbox"> nên chọn được một hoặc nhiều.',1,''],
+['Khung lí do dùng <textarea> nên chỉ nhập được trên một dòng.',0,'<textarea> cho nhập nhiều dòng.']]}
+];
+let T;
+function tfStart(){T={n:0,sc:0,tot:0,order:shuf(TF.map((_,i)=>i))};tfAsk()}
+function tfAsk(){
+ app.textContent='';const g=TF[T.order[T.n]],c=el('div','card');
+ c.append(el('div','mu','Đúng sai - Câu '+(T.n+1)+'/'+TF.length));
+ const b=el('div','bar'),f=el('i');f.style.width=(T.n/TF.length*100)+'%';b.append(f);c.append(b);
+ c.append(el('h2','stem',g.q));
+ let left=g.i.length;
+ const nx=btn(T.n+1<TF.length?'Câu tiếp theo':'Xem kết quả',()=>{T.n++;T.n<TF.length?tfAsk():tfEnd()},'p');nx.style.marginTop='12px';
+ g.i.forEach((s,k)=>{
+  const w=el('div','w');w.append(el('div',0,'abcd'[k]+') '+s[0]));
+  const r=el('div','row');r.style.marginTop='6px';const ex=el('div','mu');
+  [['Đúng',1],['Sai',0]].forEach(([l,v])=>{const x=btn(l,()=>{
+   [...r.children].forEach(y=>y.disabled=true);T.tot++;
+   if(v===s[1]){T.sc++;x.classList.add('ok')}else{x.classList.add('no');[...r.children].find(y=>y!==x).classList.add('ok')}
+   ex.textContent=(v===s[1]?'Chính xác. ':'Chưa đúng. ')+'Đáp án: '+(s[1]?'Đúng':'Sai')+(s[2]?'. '+s[2]:'');
+   if(--left===0)c.append(nx)});r.append(x)});
+  w.append(r,ex);c.append(w)});
+ app.append(c);app.append(btn('Thoát về trang chủ',home))}
+function tfEnd(){
+ app.textContent='';const c=el('div','card');
+ c.append(el('div','mu','Kết quả phần đúng sai'),el('div','big',T.sc+'/'+T.tot),el('div','mu','Số ý trả lời đúng'));app.append(c);
+ const r=el('div','row');r.append(btn('Làm lại',tfStart,'p'),btn('Trang chủ',home));app.append(r)}
+home();
+</script>
+</body>
+</html>
